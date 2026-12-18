@@ -7,22 +7,22 @@ class BinoCli < Formula
   desc "CLI tool for building pixel-perfect PDF reports from YAML manifests and SQL queries"
   homepage "https://cli.bino.bi"
   license "AGPL-3.0-or-later"
-  version "0.132.0"
+  version "0.133.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/bino-bi/bino-cli-releases/releases/download/v0.132.0/bino-cli_Darwin_arm64.tar.gz"
-      sha256 "f3ff4442086d4d7c53df3a9fb4bbd65a0a508712b367d6d5acb11dc113518138"
+      url "https://github.com/bino-bi/bino-cli-releases/releases/download/v0.133.0/bino-cli_Darwin_arm64.tar.gz"
+      sha256 "ceafebc03c85275593836afedb50fa596593486735b224a2a8d36e67a4664ed9"
     else
-      url "https://github.com/bino-bi/bino-cli-releases/releases/download/v0.132.0/bino-cli_Darwin_x86_64.tar.gz"
-      sha256 "eccefa03484145eec1b01a96c0b987df7464316de7e1dd3671e48e0e7b8cbb7a"
+      url "https://github.com/bino-bi/bino-cli-releases/releases/download/v0.133.0/bino-cli_Darwin_x86_64.tar.gz"
+      sha256 "f62dea9be3388660e6b01b0cc4d92fa13bdf3f2a7b5a11441d23a8c5eb05c577"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/bino-bi/bino-cli-releases/releases/download/v0.132.0/bino-cli_Linux_x86_64.tar.gz"
-      sha256 "0cdfd6aa3e7670adc24303303cbbd439e8085bc867c8278b02b472f344c2e01b"
+      url "https://github.com/bino-bi/bino-cli-releases/releases/download/v0.133.0/bino-cli_Linux_x86_64.tar.gz"
+      sha256 "3111cc46371a51f2f54dd51784df964f589990241a9486ea91b9691f8479ce79"
     end
   end
 
